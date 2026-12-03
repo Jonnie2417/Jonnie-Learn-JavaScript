@@ -1,6 +1,7 @@
 const filmer = ["Inception", "The Matrix", "Interstellar", "Dune"];
 
-console.log("Mina favoritfilmer:";
+console.log("Mina favoritfilmer:");
 
 for (let i = 0; i < filmer.length; i++) {
-  console.log((i + 1) + ". " + filmer[i];
+  console.log((i + 1) + ". " + filmer[i]);
+}

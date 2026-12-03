@@ -1,0 +1,10 @@
+const temperatur = 2;
+const regnarDet = true;
+
+if (temperatur < 0) {
+console.log("Det är minusgrader! Ta på dig vinterjacka och mössa.");
+} else if (temperatur < 15) {
+console.log("Ganska svalt ute. En tjocktröja eller vårjacka blir lagom.");
+} else {
+console.log("Varmt och skönt! Det räcker med en t-shirt.");
+}

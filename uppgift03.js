@@ -1,5 +1,5 @@
 function raknaUtReaPris(ordinariePris) {
-  let rabatt = ordinariePris * 0.20;
+  let rabatt = ordinariePris * 0.50;
   let nyttPris = ordinariePris - rabatt;
   return nyttPris;
 }

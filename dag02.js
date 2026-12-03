@@ -8,3 +8,7 @@ console.log("Ganska svalt ute. En tjocktröja eller vårjacka blir lagom.");
 } else {
 console.log("Varmt och skönt! Det räcker med en t-shirt.");
 }
+
+if (regnarDet) {
+  console.log("Glöm inte paraplyet.");
+}

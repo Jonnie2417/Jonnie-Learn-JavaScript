@@ -6,3 +6,4 @@ console.log("Antal varor just nu: " + inkopslista.length);
 inkopslista.push("Kaffe");
 
 console.log("Nu är hela listan: " + inkopslista);
+console.log("Nytt antal varor: " inkopslista.length);

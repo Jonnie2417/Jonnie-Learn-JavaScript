@@ -4,4 +4,6 @@ console.log("Mina favoritfilmer:");
 
 for (let i = 0; i < filmer.length; i++) {
   console.log((i + 1) + ". " + filmer[i]);
+} else if (filmer[i] === "The Matrix") {
+  console.log("Det här är min absoluta favorit:" + filmer);
 }

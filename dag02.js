@@ -11,4 +11,6 @@ console.log("Varmt och skönt! Det räcker med en t-shirt.");
 
 if (regnarDet) {
   console.log("Glöm inte paraplyet.");
+} else {
+  console.log("Du kan lämna paraplyet hemma.");
 }

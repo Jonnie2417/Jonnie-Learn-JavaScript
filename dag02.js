@@ -1,5 +1,5 @@
 const temperatur = 2;
-const regnarDet = true;
+const regnarDet = false;
 
 if (temperatur < 0) {
 console.log("Det är minusgrader! Ta på dig vinterjacka och mössa.");

@@ -7,3 +7,6 @@ inkopslista.push("Kaffe");
 
 console.log("Nu är hela listan: " + inkopslista);
 console.log("Nytt antal varor: " + inkopslista.length);
+
+inkopslista[1] = "Knäckebröd";
+console.log("Nu är hela listan: " + inkopslista);
